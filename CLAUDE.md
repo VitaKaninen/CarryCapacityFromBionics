@@ -175,6 +175,11 @@ reachable via two packageIds get two entries (RBSE/RBSE‑HC, EPOE old/new, Arch
   LoadFolders.xml is deliberately listed in reverse (SimpleMode = main box lowest, Common last).
   Correctness never depends on
   this (CCFB_Section is idempotent); only the menu's section order does.
+  **Not true on 1.7.5028** (decompiled `DirectXmlLoader.XmlAssetsInModFolder`): it gathers every
+  load folder's `Patches/` files, then sorts them by mod-relative path (`OrdinalIgnoreCase`), so
+  patch files apply in **alphabetical filename order**, ignoring LoadFolders order. Broke
+  `CCFB_RowMenu`'s add to `li[tag="CCFB_SimpleExamples"]/rows` (created by `CCFB_SimpleMode.xml`):
+  every row in a file named before "SimpleMode" logs a "Failed to find a node" error (2026-12-03).
 - Settings changes require a **game restart** (stated in the menu UI).
 - The mod only ever adds `statOffsets` to the implant's `HediffDef` stage — never touches body
   parts or recipes.

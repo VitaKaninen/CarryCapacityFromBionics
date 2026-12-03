@@ -52,8 +52,9 @@
    update the Google Sheet.
 4. **Keys**: `<ModShortName><defName>` (strip `Left`/`Right` — L/R pairs share one key, the
    menu dedup-guard shows a single row controlling both hediffs).
-5. **Create folder(s)** `1.6/Mods/<ModShortName>[_<Condition>]/Patches/CCFB_<Folder>.xml`
-   (filename MUST be unique across all folders — see CLAUDE.md gotchas). File = one
+5. **Create folder(s)** `1.6/Mods/<ModShortName>[_<Condition>]/Patches/CCFB_<NNN>_<Folder>.xml`
+   (filename MUST be unique across all folders; `NNN` = its slot in the reversed LoadFolders
+   list, between its neighbours' numbers — see CLAUDE.md gotchas). File = one
    `ApplyPatch → CCFB_Section` (label, tag) + one `ApplyPatch → CCFB_Implant` per hediff:
    args `defName | key | label | toggleDefault | kgDefault | sectionTag`.
 6. **LoadFolders.xml**: add gated entries. The settings-menu sections are kept in

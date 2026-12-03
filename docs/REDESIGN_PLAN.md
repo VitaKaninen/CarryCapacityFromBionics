@@ -7,7 +7,7 @@ the chosen numbers and are never patched or stored. Extra % and animals are % of
 (body size × 35), so they stay C# StatParts (`CarryCapacityMissingParts.dll`, no Harmony).
 
 ## 1+2. Main box: mode, options, extra % — built 2026-11-08 (layout v2, awaiting in-game test)
-`1.6/SimpleMode/Patches/CCFB_SimpleMode.xml` (LoadFolders lowest = applies first = top of menu)
+`1.6/SimpleMode/Patches/CCFB_010_SimpleMode.xml` (LoadFolders lowest = applies first = top of menu)
 adds one Section box (tag `CCFB_MainBox`): title, `Setting_ModeChoice` on `ToggleSectionSimple`
 (our C# radio: button left, Medium label, gray description below — user; XE RadioButtons puts
 the button on the right; values "true" = Easy / "false" = Advanced), then a SplitColumn — left =

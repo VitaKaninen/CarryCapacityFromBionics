@@ -38,7 +38,7 @@ body parts and, scaled by lost HP, for damaged ones. Design spec: `.claude/missi
   Explanation lines (itemized per part + cap lines + "Raised to minimum") appear in the
   stat-breakdown dialog via `ExplanationPart`; that dialog is the only display surface (decided).
 - Settings: a "Missing body part penalties" block inside Core Implants, shown in Advanced mode
-  when the main box checkbox is ticked (`1.6/MissingParts/Patches/CCFB_MissingParts.xml`, ungated,
+  when the main box checkbox is ticked (`1.6/MissingParts/Patches/CCFB_030_MissingParts.xml`, ungated,
   below `1.6/Ludeon/Core` in LoadFolders; it creates the Core section and inserts the block after
   the `CCFB_Core` rows; reset keys go to Core's button). First row = floor
   `MissingPartFloor` (default 0 kg, positive, no checkbox); then per-part

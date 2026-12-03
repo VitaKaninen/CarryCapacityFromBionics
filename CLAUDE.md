@@ -104,7 +104,7 @@ Implant PatchDefs are thin wrappers over `CCFB_ImplantCore` (row placement, pena
 are injected at patch time by the PatchDefs, **only for folders that actually loaded** — so the
 menu needs no `MayRequire` gating at all.
 
-**Per-source patch files** live at `1.6/<Source>/Patches/CCFB_<Folder>.xml`
+**Per-source patch files** live at `1.6/<Source>/Patches/CCFB_<NNN>_<Folder>.xml` (NNN = order, see gotchas)
 (`1.6/Ludeon/{Core,Royalty,Anomaly}` and `1.6/Mods/<ModShortName>`; filenames MUST stay unique
 across folders — see gotchas). Each file is just one `ApplyPatch → CCFB_Section` call, then one
 `ApplyPatch → CCFB_Implant` call per implant.
@@ -166,20 +166,19 @@ reachable via two packageIds get two entries (RBSE/RBSE‑HC, EPOE old/new, Arch
   (e.g. two folders each containing `Patches/CarryCapacity.xml`) shadow each other and only one
   loads — **silently, no error anywhere**. The first refactor build named every per-source file
   `CarryCapacity.xml`; only one of six files ran (menu showed only the EPOE section, other
-  implants got no bonus). Hence the `CCFB_<Folder>.xml` naming. The OLD 252-file layout dodged
+  implants got no bonus). Hence the `CCFB_<NNN>_<Folder>.xml` naming. The OLD 252-file layout dodged
   this by accident with its unique-per-implant names — though not entirely: RBSE, EPOE and
   EPOE‑Forked shared names like `AdvancedBionicArm.xml`, a latent version of the same bug when
   two of those mods were active together.
-- **RimWorld processes `loadFolders` bottom-up** (last entry applies first), so patch-file
-  application order — and therefore settings-menu section order — follows the reversed list.
-  LoadFolders.xml is deliberately listed in reverse (SimpleMode = main box lowest, Common last).
-  Correctness never depends on
-  this (CCFB_Section is idempotent); only the menu's section order does.
-  **Not true on 1.7.5028** (decompiled `DirectXmlLoader.XmlAssetsInModFolder`): it gathers every
-  load folder's `Patches/` files, then sorts them by mod-relative path (`OrdinalIgnoreCase`), so
-  patch files apply in **alphabetical filename order**, ignoring LoadFolders order. Broke
-  `CCFB_RowMenu`'s add to `li[tag="CCFB_SimpleExamples"]/rows` (created by `CCFB_SimpleMode.xml`):
-  every row in a file named before "SimpleMode" logs a "Failed to find a node" error (2026-12-03).
+- **Patch application order has two rules, so filenames carry it: `CCFB_<NNN>_<Folder>.xml`.**
+  1.5/1.6 apply load folders bottom-up (last `loadFolders` entry first). 1.7.5028 ignores folder
+  order: `DirectXmlLoader.XmlAssetsInModFolder` sorts all `Patches/` files by mod-relative path
+  (`OrdinalIgnoreCase`), i.e. by filename. `NNN` (step 10) = position in the reversed `<v1.6>`
+  list, so both rules give the same order. Order matters: `CCFB_010_SimpleMode` must run before
+  every row file (`CCFB_RowMenu` adds to its `CCFB_SimpleExamples` rows — otherwise one
+  "Failed to find a node" error per row), menu section order follows it, and
+  `CCFB_500_MenuFooter` must be last. New folder → pick an unused number between its neighbours
+  in the reversed list (renumber with `git mv` if no gap is left).
 - Settings changes require a **game restart** (stated in the menu UI).
 - The mod only ever adds `statOffsets` to the implant's `HediffDef` stage — never touches body
   parts or recipes.

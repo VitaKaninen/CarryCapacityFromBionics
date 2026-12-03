@@ -36,7 +36,7 @@ namespace Vita.CarryCapacityFromBionics.MissingParts
         public static BodyPartDef pelvisDef;
         public static float spinePelvisFrac;
 
-        // Defaults MUST stay in sync with 1.6/MissingParts/Patches/CCFB_MissingParts.xml
+        // Defaults MUST stay in sync with 1.6/MissingParts/Patches/CCFB_030_MissingParts.xml
         // (XE only stores a value once the user saves the settings menu). Values are percent
         // numbers exactly as shown in the menu. Children of each limb sum exactly to their
         // parent (femur 12.5 + tibia 5 + foot 7.5 = leg 25; clavicle 5 + arm 10 = shoulder 15;

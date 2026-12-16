@@ -15,7 +15,7 @@ No open question.
 
 **Deliberate, don't "fix":** typed-in B for Fray (165–176) and native-VEF rows (271–274, 329, 334, 335);
 ×100 in the two animal sections; animal reference rows for other mods' variants; Totemic Arm 0.75 = average of 3 defs;
-EPOE-Forked Adv. Bionic Spine at eff 1.35 / 30 kg although its def says 1.25 (user treats 1.25 as an oversight).
+EPOE-Forked Adv. Bionic Spine 1.25 / 25 kg (its def) vs original EPOE 1.35 / 30 kg, on one shared key.
 
 **Known:** installs that already ran Bionic Pawns keep the old muscle values in Advanced (XE saves defaults,
 see `XML_EXTENSIONS.md`); keys were not renamed, user told to use "Reset this section".

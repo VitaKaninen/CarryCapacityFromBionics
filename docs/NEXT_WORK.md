@@ -1,4 +1,31 @@
-# Next work — handoff (session 2026-11-08)
+# Next work — handoff
+
+## Session 2026-12-16 (latest; start here)
+**User asked:** difficulty of supporting DMS, DMS II, Synthriada → build all 3 without the neurochord →
+Google Sheet rows → are the sheet's B/F formulas consistent → fix Bionic Pawns muscles, check the sheet.
+
+**Done (pushed + deployed):**
+- `b09e2ac` DMS + Synthriada, 9 rows (facts: `SUPPORTED_MODS.md`).
+- `4544b53` Bionic Pawns muscles 45/70/70/95 → 15/25/25/35 (had used the animal ×100 formula).
+- Sheet audit: all values matched the mod before the muscle change; efficiencies compared with every installed
+  source mod. Not installed, so unchecked: SoS2, VOID, original BOR.
+
+**Asked last, unanswered:** change the mod to 25 kg for both
+- EPOE-Forked Adv. Bionic Spine (now 30; its source efficiency is 1.25, sheet had 1.35; original EPOE is
+  really 1.35, keep its 30), and
+- II Extra Adv. Bionic Arm (RBSE), L + R (now 20; sheet 1.3, RBSE's own arm 1.5; II's own final Manipulation is +0.4)?
+
+**Sheet fixes given to the user (theirs to make; row numbers as of this date):** F91:F99 ← copy F115;
+C156 1.25 → 1.35 (value stays 7); C160 1.35 → 1.25; C270 1.3 → 1.5 if they agree.
+
+**Deliberate, don't "fix":** typed-in B for Fray (165–176) and native-VEF rows (271–274, 329, 334, 335);
+×100 in the two animal sections; animal reference rows for other mods' variants; Totemic Arm 0.75 = average of 3 defs.
+
+**Known:** installs that already ran Bionic Pawns keep the old muscle values in Advanced (XE saves defaults,
+see `XML_EXTENSIONS.md`); keys were not renamed, user told to use "Reset this section".
+User must paste the About.xml description into the Workshop page after uploading (3 mods added to the list).
+
+# Earlier: session 2026-11-08
 
 ## User's asks
 1. Add support for **A Dog Said... Animal Prosthetics 2** (ADSAP2, `SamBucher.ADogSaidAnimalProsthetics2`,

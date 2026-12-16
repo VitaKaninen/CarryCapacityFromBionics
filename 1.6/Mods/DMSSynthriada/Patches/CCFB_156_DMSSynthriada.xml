@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Section</patchName>
+		<arguments>
+			<li>Dead Man's Switch - Synthriada</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMSSR_HeteroBionicArm</li>
+			<li>DMSSRHeteroBionicArm</li>
+			<li>Heterogeneous Arm</li>
+			<li>true</li>
+			<li>20</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMSSR_HeteroBionicLeg</li>
+			<li>DMSSRHeteroBionicLeg</li>
+			<li>Heterogeneous Leg</li>
+			<li>true</li>
+			<li>35</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMSSR_SemiAutonomousBionicArm</li>
+			<li>DMSSRSemiAutonomousBionicArm</li>
+			<li>Semi-Autonomous Arm</li>
+			<li>true</li>
+			<li>25</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMSSR_SemiAutonomousBionicLeg</li>
+			<li>DMSSRSemiAutonomousBionicLeg</li>
+			<li>Semi-Autonomous Leg</li>
+			<li>true</li>
+			<li>40</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMSSR_SemiAutonomousBionicSpine</li>
+			<li>DMSSRSemiAutonomousBionicSpine</li>
+			<li>Semi-Autonomous Spine</li>
+			<li>true</li>
+			<li>35</li>
+			<li>DMSSR</li>
+		</arguments>
+	</Operation>
+</Patch>

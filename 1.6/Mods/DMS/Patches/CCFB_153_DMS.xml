@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Section</patchName>
+		<arguments>
+			<li>Dead Man's Switch</li>
+			<li>DMS</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMS_ProstheticArm</li>
+			<li>DMSProstheticArm</li>
+			<li>Mechaneural Arm</li>
+			<li>true</li>
+			<li>12.5</li>
+			<li>DMS</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMS_ProstheticLeg</li>
+			<li>DMSProstheticLeg</li>
+			<li>Mechaneural Leg</li>
+			<li>true</li>
+			<li>20</li>
+			<li>DMS</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMS_SyntheticArm</li>
+			<li>DMSSyntheticArm</li>
+			<li>Biosynthetic Arm</li>
+			<li>true</li>
+			<li>12.5</li>
+			<li>DMS</li>
+		</arguments>
+	</Operation>
+	<Operation Class="XmlExtensions.ApplyPatch">
+		<patchName>CCFB_Implant</patchName>
+		<arguments>
+			<li>DMS_SyntheticLeg</li>
+			<li>DMSSyntheticLeg</li>
+			<li>Biosynthetic Leg</li>
+			<li>true</li>
+			<li>20</li>
+			<li>DMS</li>
+		</arguments>
+	</Operation>
+</Patch>

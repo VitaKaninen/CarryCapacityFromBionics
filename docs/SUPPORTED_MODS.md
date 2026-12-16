@@ -104,6 +104,18 @@
   - Redux Umbral exoskeleton 135: `CCFB_UtilityStageImplant` (unit `kgUtilityStage`) patches only
     `stages/li[minSeverity="1.5"]` = utility form. Redux Umbral spine has no known way to get it; row kept (user).
   - Excluded (user): solar precision hand, organs, glands, combat/stat implants, exoskull, utility pod.
+- Dead Man's Switch — `Aoba.DeadManSwitch.Core`, one packageId for two Workshop items: DMS (ws 3121742525,
+  1.4–1.6) and DMS II (ws 3819799478, 1.7); never both. Folder `1.6/Mods/DMS`, keys `DMS*`, same defs in both:
+  mechaneural (eff 1.15) and biosynthetic (1.25) arm 12.5 / leg 20 (tech 2).
+  Excluded (user): `DMS_ProstheticSpine` (neurochord): a sub-brain that only slows tiring. Organs, eyes, filter,
+  mech-only modifications also skipped.
+  Its dependency Fortified Framework (`AOBA.Framework`) postfixes `MassUtility.Capacity` with its own stat
+  `FFF_MassCarryCapacity` (additive, on apparel and mech upgrades; none of our rows): grep for that stat too
+  when checking a DMS-family mod for double-dip.
+- Dead Man's Switch - Synthriada — `Cephalopod.DeadManSwitch.Synthriada` (ws 3835512735, 1.7 only, `<v1.6>` block
+  only; needs DMS II). Folder `1.6/Mods/DMSSynthriada`, keys `DMSSR*`, tech 3: heterogeneous (eff 1.4) arm 20 /
+  leg 35; semi-autonomous (1.6) arm 25 / leg 40 / spine 35. The semi-autonomous parts' biogel comp never
+  touches stages, so the bonus does not depend on the reservoir.
 
 ## Planned future support (per VitaKaninen, 2026-06)
 - (built) YAPE - Animals (ws 2808876573) and A Dog Said... Animal Prosthetics 2 (ws 3238353862) —

@@ -42,6 +42,9 @@ Optional: penalties for prosthetics, and for missing or injured body parts.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3253594129]Beyond Our Reach[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3844019895]Beyond Our Reach :: Redux[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3755254744]Bionic Pawns[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525]Dead Man's Switch[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478]Dead Man's Switch II[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3835512735]Dead Man's Switch - Synthriada[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2882712052]EPOE 1.6 Update (Expanded Prosthetics and Organ Engineering)[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302]EPOE-Forked: Expanded Prosthetics and Organ Engineering - Forked[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2008970276]EPOE-Forked: Royalty DLC expansion[/url]
@@ -108,5 +111,7 @@ If you find any bugs, have some suggestions, or would like to see other mods sup
 		<li>notdvd.fraymod</li>
 		<li>bambaryla.bor</li>
 		<li>bambaryla.bor.redux</li>
+		<li>Aoba.DeadManSwitch.Core</li>
+		<li>Cephalopod.DeadManSwitch.Synthriada</li>
 	</loadAfter>
 </ModMetaData>

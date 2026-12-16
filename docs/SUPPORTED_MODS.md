@@ -34,7 +34,7 @@
   One folder holds the base rows AND the FSF ABE (`XER_AdvancedBionic*`) / YAPE (`BIE_Ultratech*`)
   rows, so the menu keeps the sheet's order; those defs exist only when Bionic Pawns' own
   name-gated compat patches ran, and the HediffDef guard skips them otherwise (needs our
-  `loadAfter` on it). Muscles are one torso implant (body-wide Moving/Manipulation) valued
+  `loadAfter` on it). Muscles are one torso implant (body-wide Moving/Manipulation), in kg (×35, not the animal ×100), valued
   from capMods; spine/skeletons are eff 1.0 → 0-value rows, default off. Organs/senses skipped.
   `CCFB_150_BionicPawnsFix.xml` repairs Bionic Pawns' own bug: 16 `options/li` in its
   `Defs/Hediffs_Local_Misc.xml` have the defName on a new line, and RimWorld uses the raw

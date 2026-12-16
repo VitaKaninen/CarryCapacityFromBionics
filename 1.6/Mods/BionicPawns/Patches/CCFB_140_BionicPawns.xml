@@ -14,7 +14,7 @@
 			<li>BPXER_BionicMuscles</li>
 			<li>Bionic Muscles</li>
 			<li>true</li>
-			<li>45</li>
+			<li>15</li>
 			<li>BP</li>
 		</arguments>
 	</Operation>
@@ -25,7 +25,7 @@
 			<li>BPXER_ArchotechMuscles</li>
 			<li>Archotech Muscles</li>
 			<li>true</li>
-			<li>70</li>
+			<li>25</li>
 			<li>BP</li>
 		</arguments>
 	</Operation>
@@ -36,7 +36,7 @@
 			<li>BPXER_AdvancedBionicMuscles</li>
 			<li>Adv. Bionic Muscles</li>
 			<li>true</li>
-			<li>70</li>
+			<li>25</li>
 			<li>BP</li>
 		</arguments>
 	</Operation>
@@ -47,7 +47,7 @@
 			<li>BPBIE_UltratechMuscles</li>
 			<li>Ultratech Muscles</li>
 			<li>true</li>
-			<li>95</li>
+			<li>35</li>
 			<li>BP</li>
 		</arguments>
 	</Operation>

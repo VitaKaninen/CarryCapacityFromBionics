@@ -10,16 +10,12 @@ Google Sheet rows → are the sheet's B/F formulas consistent → fix Bionic Paw
 - Sheet audit: all values matched the mod before the muscle change; efficiencies compared with every installed
   source mod. Not installed, so unchecked: SoS2, VOID, original BOR.
 
-**Asked last, unanswered:** change the mod to 25 kg for both
-- EPOE-Forked Adv. Bionic Spine (now 30; its source efficiency is 1.25, sheet had 1.35; original EPOE is
-  really 1.35, keep its 30), and
-- II Extra Adv. Bionic Arm (RBSE), L + R (now 20; sheet 1.3, RBSE's own arm 1.5; II's own final Manipulation is +0.4)?
-
-**Sheet fixes given to the user (theirs to make; row numbers as of this date):** F91:F99 ← copy F115;
-C156 1.25 → 1.35 (value stays 7); C160 1.35 → 1.25; C270 1.3 → 1.5 if they agree.
+**Resolved 2026-12-16 (user):** sheet and mod agree on every row. II Extra Adv. Bionic Arm (RBSE) 20 → 25 (eff 1.5).
+No open question.
 
 **Deliberate, don't "fix":** typed-in B for Fray (165–176) and native-VEF rows (271–274, 329, 334, 335);
-×100 in the two animal sections; animal reference rows for other mods' variants; Totemic Arm 0.75 = average of 3 defs.
+×100 in the two animal sections; animal reference rows for other mods' variants; Totemic Arm 0.75 = average of 3 defs;
+EPOE-Forked Adv. Bionic Spine at eff 1.35 / 30 kg although its def says 1.25 (user treats 1.25 as an oversight).
 
 **Known:** installs that already ran Bionic Pawns keep the old muscle values in Advanced (XE saves defaults,
 see `XML_EXTENSIONS.md`); keys were not renamed, user told to use "Reset this section".

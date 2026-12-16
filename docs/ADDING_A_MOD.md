@@ -19,6 +19,8 @@
   labels only (sign selects the penalty formula); pure utility arms (drill/field/claw) → weight 0%.
 - partEfficiency comes from the hediff's `addedPartProps/partEfficiency` (for implants without
   one, e.g. muscle stimulators, estimate from its capMods).
+  Spine and pelvis efficiency multiply the pawn's Moving directly, uncapped (`PawnCapacityWorker_Moving`, 1.7);
+  Manipulation and vanilla mass capacity ignore them.
 - **Defaults convention**: positive values default ON; zero-value utility parts and all
   negative (prosthetic-penalty) entries are written ON, but the arg is ignored: they apply in Easy
   only with the main box's `SimplePenalties` and in Advanced default OFF per row. A mod whose rows

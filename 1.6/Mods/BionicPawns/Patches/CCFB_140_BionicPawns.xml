@@ -101,8 +101,8 @@
 			<li>XER_ArchotechSpine</li>
 			<li>BPXER_ArchotechSpine</li>
 			<li>Archotech Spine</li>
-			<li>false</li>
-			<li>0</li>
+			<li>true</li>
+			<li>20</li>
 			<li>BP</li>
 		</arguments>
 	</Operation>

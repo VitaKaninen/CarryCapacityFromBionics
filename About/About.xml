@@ -34,9 +34,6 @@ Optional: penalties for prosthetics, and for missing or injured body parts.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Is it compatible with Combat Extended?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] No. Combat Extended replaces the carrying capacity that this mod adds to with its own "carry weight" system, so the bonuses from this mod have no effect. It should not cause errors, but it will not do anything either.
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Is it compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571]Elite Bionics Framework[/url] (EBF)?
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] Yes. The optional penalty for injured body parts uses the max HP from EBF. Load order does not matter.
-
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] What mods are supported?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] The following mods are currently supported:
 
@@ -51,6 +48,7 @@ Optional: penalties for prosthetics, and for missing or injured body parts.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3121742525]Dead Man's Switch[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819799478]Dead Man's Switch II[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3835512735]Dead Man's Switch - Synthriada[/url]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571]Elite Bionics Framework[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2882712052]EPOE 1.6 Update (Expanded Prosthetics and Organ Engineering)[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1949064302]EPOE-Forked: Expanded Prosthetics and Organ Engineering - Forked[/url]
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2008970276]EPOE-Forked: Royalty DLC expansion[/url]

@@ -34,6 +34,9 @@ Optional: penalties for prosthetics, and for missing or injured body parts.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Is it compatible with Combat Extended?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] No. Combat Extended replaces the carrying capacity that this mod adds to with its own "carry weight" system, so the bonuses from this mod have no effect. It should not cause errors, but it will not do anything either.
 
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Is it compatible with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1665403571]Elite Bionics Framework[/url] (EBF)?
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] Yes. The optional penalty for injured body parts uses the max HP from EBF. Load order does not matter.
+
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] What mods are supported?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] The following mods are currently supported:
 

@@ -11,7 +11,7 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
 - User: upload, then reply to the Workshop commenter who asked for EBF support (they also run Combat Extended). EBF fix
   confirmed in game 2026-12-24 (42/54 HP shoulder = -0.93 kg, no EBF error).
 - Sync ADSAP2 defaults to the sheet once the user revises it.
-- User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list, CE question added).
+- User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list, CE + EBF questions added).
 
 ## Open questions
 None. Not installed, so never checked against their source defs: SoS2, VOID, original BOR.

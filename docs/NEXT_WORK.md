@@ -9,7 +9,7 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
 
 ## Next step
 - Sync ADSAP2 defaults to the sheet once the user revises it.
-- User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list).
+- User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list, CE question added).
 
 ## Open questions
 - **EBF (`V1024.EBFramework`, ws 1665403571) support, requested by a user; not started, awaiting user's go.**
@@ -17,11 +17,6 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
   "violates the EBF protocol" warning for that call and returns the unmodified max HP, so damage on HP-boosted parts is
   under-counted. Fix: when EBF is active call `EBF.EBFEndpoints:GetMaxHealthWithEBF(BodyPartRecord, Pawn, bool useCache = true)`
   by reflection/delegate (their README suggests a Harmony reverse patch; our DLL has no Harmony), else vanilla.
-- **Combat Extended cancels all our bonuses (read in CE source, not tested in game).** Its `MassUtility.Capacity` postfix
-  replaces any non-zero result with its own `CarryWeight` stat (base 40), ignoring `VEF_MassCarryCapacity` and
-  `CarryCapacityBonus`. Support would mean targeting `CarryWeight` when `CETeam.CombatExtended` is active (hediffs, and the
-  StatPart). User to decide.
-
 Not installed, so never checked against their source defs: SoS2, VOID, original BOR.
 
 ## Decisions (user) and why
@@ -39,6 +34,10 @@ Not installed, so never checked against their source defs: SoS2, VOID, original 
 - Kenshi Fauna 1.6 fork (ws 3535797656) keeps packageId `EL.KenshiFauna`, so ADSAP2's Kenshi parts load.
 - Some shared keys have per-file defaults (EPOE vs EPOE-Forked; FSF ABE 40 vs VBE 25 Archotech Spine): the pairs can't run
   together, so no conflict.
+- Combat Extended = declared incompatible (`incompatibleWith` + FAQ, 2026-12-24), not supported: its `MassUtility.Capacity`
+  postfix replaces any non-zero result with its own `CarryWeight` stat (base 40), ignoring `VEF_MassCarryCapacity` and
+  `CarryCapacityBonus`. Read in CE source, not tested. Support would mean targeting `CarryWeight`.
+- Niilo's QoL (ws 2633406344) audited 2026-12-24: compatible, it only reads `MassUtility.Capacity`.
 
 ## Deliberate, don't "fix"
 Typed-in B for Fray (165–176) and native-VEF rows (271–274, 329, 334, 335); ×100 in the two animal sections; animal

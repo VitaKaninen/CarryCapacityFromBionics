@@ -31,6 +31,9 @@ Optional: penalties for prosthetics, and for missing or injured body parts.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Can I add it to an existing save?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] Yes, it can be safely added or removed at any time.
 
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] Is it compatible with Combat Extended?
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] No. Combat Extended replaces the carrying capacity that this mod adds to with its own "carry weight" system, so the bonuses from this mod have no effect. It should not cause errors, but it will not do anything either.
+
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]Q:[/url] What mods are supported?
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3564369362]A:[/url] The following mods are currently supported:
 
@@ -74,6 +77,9 @@ If you find any bugs, have some suggestions, or would like to see other mods sup
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2574315206</steamWorkshopUrl>
 		</li>
 	</modDependencies>
+	<incompatibleWith>
+		<li>CETeam.CombatExtended</li>
+	</incompatibleWith>
 	<loadAfter>
 		<li>Ludeon.Rimworld</li>
 		<li>Ludeon.Rimworld.Royalty</li>

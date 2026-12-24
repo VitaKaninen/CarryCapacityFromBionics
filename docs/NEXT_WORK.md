@@ -13,7 +13,7 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
 
 ## Open questions
 - **EBF (`V1024.EBFramework`, ws 1665403571) support, requested by a user; not started, awaiting user's go.**
-  `StatPart_MissingBodyParts.cs` calls `part.def.GetMaxHealth(pawn)` twice (damage scaling + leg helper). EBF logs a
+  `StatPart_MissingBodyParts.cs` calls `part.def.GetMaxHealth(pawn)` twice (damage loop + `PartLossFactor`). EBF logs a
   "violates the EBF protocol" warning for that call and returns the unmodified max HP, so damage on HP-boosted parts is
   under-counted. Fix: when EBF is active call `EBF.EBFEndpoints:GetMaxHealthWithEBF(BodyPartRecord, Pawn, bool useCache = true)`
   by reflection/delegate (their README suggests a Harmony reverse patch; our DLL has no Harmony), else vanilla.

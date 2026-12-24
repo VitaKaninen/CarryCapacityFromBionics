@@ -12,7 +12,17 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
 - User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list).
 
 ## Open questions
-None. Not installed, so never checked against their source defs: SoS2, VOID, original BOR.
+- **EBF (`V1024.EBFramework`, ws 1665403571) support, requested by a user; not started, awaiting user's go.**
+  `StatPart_MissingBodyParts.cs` calls `part.def.GetMaxHealth(pawn)` twice (damage scaling + leg helper). EBF logs a
+  "violates the EBF protocol" warning for that call and returns the unmodified max HP, so damage on HP-boosted parts is
+  under-counted. Fix: when EBF is active call `EBF.EBFEndpoints:GetMaxHealthWithEBF(BodyPartRecord, Pawn, bool useCache = true)`
+  by reflection/delegate (their README suggests a Harmony reverse patch; our DLL has no Harmony), else vanilla.
+- **Combat Extended cancels all our bonuses (read in CE source, not tested in game).** Its `MassUtility.Capacity` postfix
+  replaces any non-zero result with its own `CarryWeight` stat (base 40), ignoring `VEF_MassCarryCapacity` and
+  `CarryCapacityBonus`. Support would mean targeting `CarryWeight` when `CETeam.CombatExtended` is active (hediffs, and the
+  StatPart). User to decide.
+
+Not installed, so never checked against their source defs: SoS2, VOID, original BOR.
 
 ## Decisions (user) and why
 - The Google Sheet is the source of truth for values. Rules + rounding: `ADDING_A_MOD.md`.

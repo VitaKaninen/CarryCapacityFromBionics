@@ -130,7 +130,7 @@ namespace Vita.CarryCapacityFromBionics.MissingParts
                 {
                     continue;
                 }
-                float maxHealth = part.def.GetMaxHealth(pawn);
+                float maxHealth = PartMaxHealth.Get(part, pawn);
                 if (maxHealth <= 0f)
                 {
                     continue;
@@ -186,7 +186,7 @@ namespace Vita.CarryCapacityFromBionics.MissingParts
                     isMissing = true;
                     return 1f;
                 }
-                float maxHealth = part.def.GetMaxHealth(pawn);
+                float maxHealth = PartMaxHealth.Get(part, pawn);
                 if (maxHealth > 0f)
                 {
                     float health = hediffSet.GetPartHealth(part);

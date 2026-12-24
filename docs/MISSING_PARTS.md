@@ -37,6 +37,9 @@ body parts and, scaled by lost HP, for damaged ones. Design spec: `.claude/missi
   only injected if at least one value is positive.
   Explanation lines (itemized per part + cap lines + "Raised to minimum") appear in the
   stat-breakdown dialog via `ExplanationPart`; that dialog is the only display surface (decided).
+- **Max HP only through `PartMaxHealth.Get(part, pawn)`**, never `part.def.GetMaxHealth(pawn)`: with Elite Bionics Framework
+  active the vanilla call logs a red "EBF protocol" error naming our namespace and ignores HP boosts. The helper binds
+  `EBF.EBFEndpoints.GetMaxHealthWithEBF(BodyPartRecord, Pawn, bool)` by reflection, else vanilla.
 - Settings: a "Missing body part penalties" block inside Core Implants, shown in Advanced mode
   when the main box checkbox is ticked (`1.6/MissingParts/Patches/CCFB_030_MissingParts.xml`, ungated,
   below `1.6/Ludeon/Core` in LoadFolders; it creates the Core section and inserts the block after

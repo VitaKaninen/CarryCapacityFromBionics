@@ -8,16 +8,13 @@ None. Last work (2026-12-16, pushed + deployed): DMS + Synthriada support (`b09e
 15/25/25/35 (`4544b53`; the old values had used the animal ×100 formula). Sheet and mod agree on every row (user).
 
 ## Next step
+- User to retest EBF fix (2026-12-24, `PartMaxHealth.cs`): Gear tab in a loaded game, no "EBF protocol" error. Then reply to the
+  Workshop commenter who asked for EBF support (they also run Combat Extended).
 - Sync ADSAP2 defaults to the sheet once the user revises it.
 - User, after uploading: paste the About.xml description into the Workshop page (3 mods added to the list, CE question added).
 
 ## Open questions
-- **EBF (`V1024.EBFramework`, ws 1665403571) support, requested by a user; not started, awaiting user's go.**
-  `StatPart_MissingBodyParts.cs` calls `part.def.GetMaxHealth(pawn)` twice (damage loop + `PartLossFactor`). EBF logs a
-  "violates the EBF protocol" warning for that call and returns the unmodified max HP, so damage on HP-boosted parts is
-  under-counted. Fix: when EBF is active call `EBF.EBFEndpoints:GetMaxHealthWithEBF(BodyPartRecord, Pawn, bool useCache = true)`
-  by reflection/delegate (their README suggests a Harmony reverse patch; our DLL has no Harmony), else vanilla.
-Not installed, so never checked against their source defs: SoS2, VOID, original BOR.
+None. Not installed, so never checked against their source defs: SoS2, VOID, original BOR.
 
 ## Decisions (user) and why
 - The Google Sheet is the source of truth for values. Rules + rounding: `ADDING_A_MOD.md`.
